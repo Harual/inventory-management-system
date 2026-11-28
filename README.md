@@ -42,7 +42,7 @@ Follow these steps to run StockMate locally.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Harual/stockmate.git
+git clone https://github.com/Harual/inventory-management-system.git
 ```
 
 ### 2. Open the Project Directory
